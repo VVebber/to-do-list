@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ed">
+  <title>Список задач</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="planner">
+    <header>
+      <h1>Список задач</h1>
+      <p class="progress" id="progress" role="status">Выполнено 0 из 0</p>
+    </header>
+
+    <form id="task-form">
+      <label for="task-title">Новая задача</label>
+      <div class="form-controls">
+        <input id="task-title" name="title" placeholder="Например, купить продукты" maxlength="160" required>
+        <button class="add" type="submit">Добавить</button>
+      </div>
+    </form>
+
+    <p id="storage-warning" role="alert" hidden>Не удалось сохранить задачи в браузере.</p>
+    <p class="empty" id="empty">Список пока пуст</p>
+    <ul class="tasks" id="tasks" aria-label="Задачи"></ul>
+  </main>
+</body>
+</html>
